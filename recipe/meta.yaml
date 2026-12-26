@@ -1,17 +1,17 @@
 {% set name = "flask-babel" %}
-{% set version = "4.0.0" %}
+{% set version = "5.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/flask_babel-{{ version }}.tar.gz
-  sha256: dbeab4027a3f4a87678a11686496e98e1492eb793cbdd77ab50f4e9a2602a593
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/flask_babel-{{ version }}.tar.gz
+  sha256: 78e65b171b44b8dcdfb4cb6f78c9604cf7dcd37b9dae183bb0f2b0a16e2b097b
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . --no-deps -vv
 
 requirements:
