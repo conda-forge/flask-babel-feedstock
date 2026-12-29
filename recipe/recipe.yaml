@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: flask-babel
-  version: "5.0.0"
+  version: "5.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/flask_babel-${{ version }}.tar.gz
-  sha256: 78e65b171b44b8dcdfb4cb6f78c9604cf7dcd37b9dae183bb0f2b0a16e2b097b
+  sha256: 9ea855835be0da8661783e6ddf2c3c6ae88ada8fd217f87b7a00d0c404d4952c
 
 build:
   number: 0
